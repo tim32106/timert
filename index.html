@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebastián Valencia - Presentación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* SECCIÓN: Presentación */
+        .presentacion {
+            background-color: #8d0000;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .presentacion h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .presentacion p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* NUEVA SECCIÓN: Sobre mí */
+        .sobremi {
+            background-color: #ffffff;
+            color: #1d1010;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .sobremi h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .sobremi p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* SECCIÓN: Imagen */
+        .foto {
+            background-color: #f1f2f6;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .foto img {
+            width: 220px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        /* SECCIÓN: Contacto */
+        .contacto {
+            background-color: #ffd4d4;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .contacto h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #1d1010;
+        }
+
+        .contacto a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #360808;
+            font-size: 18px;
+        }
+
+        .contacto a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #1d1010;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+   /* SECCIÓN: Proyectos */
+.proyectos {
+    background-color: #f8f9fa;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.proyectos h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #1d1010;
+}
+
+.proyecto-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.proyecto {
+    background-color: #ffffff;
+    border: 1px solid #dcdde1;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.proyecto h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #360808;
+}
+
+.proyecto p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.proyecto a {
+    text-decoration: none;
+    color: white;
+    background-color: #360808;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.proyecto a:hover {
+    background-color: #360808;
+}
+
+   </style>
+</head>
+<body>
+
+    <!-- SECCIÓN 1: Presentación -->
+    <section class="presentacion">
+        <h1>Hola, soy tim</h1>
+        <p>Soy un apasionado de la tecnología, interesado en el desarrollo web y diseño digital. Esta es mi página personal de presentación.</p>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Sobre mí -->
+    <section class="sobremi">
+        <h2>Sobre mí</h2>
+        <p>
+            Tengo 17 años estudio diseño grafico y estoy aprendiendo sobre diseño web
+            En mi tiempo libre me encanta la música, los videojuegos y colaborar en proyectos con amigos.
+        </p>
+    </section>
+<!-- NUEVA SECCIÓN: Proyectos -->
+<section class="proyectos">
+    <h2>Mis Proyectos</h2>
+    <div class="proyecto-lista">
+
+        <!-- Proyecto 1 -->
+        <div class="proyecto">
+            <h3>Calculadora Web</h3>
+            <p>Una aplicación simple </p>
+            <a href="https://github.com/usuario/calculadora" target="_blank">Ver proyecto</a>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="proyecto">
+            <h3>Mi Portafolio</h3>
+            <p>Una página web personal para mostrar mis habilidades</p>
+            <a href="https://github.com/usuario/portafolio" target="_blank">Ver proyecto</a>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="proyecto">
+            <h3>To-Do List</h3>
+            <p>Aplicación para gestionar tareas del día a día</p>
+            <a href="https://github.com/usuario/todolist" target="_blank">Ver proyecto</a>
+        </div>
+
+    </div>
+</section>
+
+    <!-- SECCIÓN 2: Imagen -->
+    <section class="foto">
+       <img src="https://francis.naukas.com/files/2016/02/Dibujo20160206-Common-Raven-The-national-bird-of-Bhutan-Image-Tom-Spross.jpg" alt="Foto de Sebastián Valencia">
+    </section>
+
+    <!-- SECCIÓN 3: Contacto -->
+    <section class="contacto">
+        <h2>Contáctame</h2>
+        <a href="mailto:sebastian@email.com">Correo</a>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/" target="_blank">GitHub</a>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        &copy; 2025 Sebastián Valencia. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
+
